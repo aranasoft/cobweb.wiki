@@ -1,5 +1,14 @@
 # Cobweb.Data.FluentMigrator
 
+FluentMigrator utilities and classes for Cobweb, a base-class utility library for .NET
+
+## Install
+
+To install the package, run the following from the Package Manager Console:
+
+```posh
+Install-Package Cobweb.Data.FluentMigrator
+```
 
 ## Column syntax utilities
 
